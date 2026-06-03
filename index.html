@@ -449,7 +449,7 @@
     /* ─── CATEGORY GRID ─── */
     .cat-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 3px;
     }
 
@@ -496,34 +496,7 @@
       color: var(--white);
       line-height: 1;
     }
-
-    /* ─── RAGAZZI FULL ─── */
-    .ragazzi-full {
-      position: relative;
-      overflow: hidden;
-    }
-
-    .ragazzi-full img {
-      width: 100%;
-      height: 65vh;
-      object-fit: cover;
-      transition: transform 0.7s ease;
-    }
-
-    .ragazzi-full:hover img { transform: scale(1.02); }
-
-    .ragazzi-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10,10,10,0.75) 0%, transparent 60%);
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      padding-bottom: 48px;
-      text-align: center;
-    }
-
-    /* ─── STATEMENT ─── */
+/* ─── STATEMENT ─── */
     .statement {
       background: var(--white);
       color: var(--black);
@@ -957,8 +930,7 @@
       .topbar { font-size: 11px; padding: 0 16px; }
       .topbar-right { display: none; }
       .process-grid { grid-template-columns: 1fr; }
-      .cat-grid { grid-template-columns: 1fr 1fr; }
-      .cat-grid .cat-card:last-child { grid-column: span 2; aspect-ratio: 16/9; }
+      .cat-grid { grid-template-columns: 1fr; }
       .contact-grid { grid-template-columns: 1fr; gap: 48px; }
       .reviews-grid { grid-template-columns: 1fr; }
       .values-grid { grid-template-columns: 1fr 1fr; }
@@ -1002,8 +974,6 @@
     <li><a href="./index.html#come-funziona">Come Funziona</a></li>
     <li><a href="./uomo.html">Uomo</a></li>
     <li><a href="./donna.html">Donna</a></li>
-    <li><a href="./accessori.html">Accessori</a></li>
-    <li><a href="./ragazzi.html">Bambino</a></li>
     <li><a href="./index.html#faq">FAQ</a></li>
     <li><a href="./index.html#contatti">Contatti</a></li>
   </ul>
@@ -1017,10 +987,6 @@
       </button>
       <div class="lang-dropdown" id="lang-dropdown">
         <a href="./index.html" aria-current="true"><img src="./images/BANDIERE/italia.jpg" alt="IT"> Italiano</a>
-        <a href="./INGLESE/index.html"><img src="./images/BANDIERE/english.jpg" alt="EN"> English</a>
-        <a href="./TEDESCO/index.html"><img src="./images/BANDIERE/Deutsch.jpg" alt="DE"> Deutsch</a>
-        <a href="./FRANCESE/index.html"><img src="./images/BANDIERE/Français.jpg" alt="FR"> Français</a>
-        <a href="./SPAGNOLO/index.html"><img src="./images/BANDIERE/Español.jpg" alt="ES"> Español</a>
       </div>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Menu">
@@ -1035,8 +1001,6 @@
   <a href="./index.html#come-funziona">Come Funziona</a>
   <a href="./uomo.html">Uomo</a>
   <a href="./donna.html">Donna</a>
-  <a href="./accessori.html">Accessori</a>
-  <a href="./ragazzi.html">Bambino</a>
   <a href="./index.html#faq">FAQ</a>
   <a href="./index.html#contatti">Contatti</a>
 </div>
@@ -1109,7 +1073,7 @@
   </div>
 </section>
 
-<!-- CATEGORY GRID: UOMO / DONNA / RAGAZZI -->
+<!-- CATEGORY GRID: UOMO / DONNA -->
 <section class="section-sm" style="background: var(--white);">
   <div class="cat-grid">
     <a href="./uomo.html" class="cat-card fade-up">
@@ -1125,14 +1089,6 @@
       <div class="cat-overlay"></div>
       <div class="cat-copy">
         <span class="cat-title">Donna</span>
-        <span class="btn btn-white" style="flex-shrink:0;">Vedi catalogo</span>
-      </div>
-    </a>
-    <a href="./ragazzi.html" class="cat-card fade-up">
-      <img src="images/ragazzi.png" alt="Ragazzi">
-      <div class="cat-overlay"></div>
-      <div class="cat-copy">
-        <span class="cat-title">Bambino</span>
         <span class="btn btn-white" style="flex-shrink:0;">Vedi catalogo</span>
       </div>
     </a>
@@ -1230,7 +1186,7 @@
       <div class="fade-up">
         <p class="section-label">Parliamo</p>
         <h2 class="contact-info-title">Contattaci</h2>
-        <p class="contact-desc">Richiedi un preventivo personalizzato senza impegno per la tua divisa da ciclismo. Il nostro team ti guiderà nella scelta del modello che più si avvicina alle tue esigenze.</p>
+        <p class="contact-desc">Richiedi un preventivo personalizzato senza impegno per la tua divisa da triathlon. Il nostro team ti guiderà nella scelta del modello che più si avvicina alle tue esigenze.</p>
 
         <div class="contact-method">
           <div class="contact-icon"><i class="fas fa-envelope"></i></div>
@@ -1278,7 +1234,7 @@
           </div>
           <div class="field">
             <label>Sport</label>
-            <input type="text" name="sport" value="Ciclismo" readonly>
+            <input type="text" name="sport" value="Triathlon" readonly>
           </div>
           <div class="field">
             <label>Numero di Atleti</label>
@@ -1334,8 +1290,8 @@
         <div class="faq-ans">Sì, è possibile effettuare riordini mantenendo la stessa grafica. Per i riordini con design invariato, la quantità minima è di 5 pezzi per articolo.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-btn"><span class="faq-num">07</span><span class="faq-q">Avete disponibili anche vestibilità per bambino?</span><span class="faq-plus">+</span></button>
-        <div class="faq-ans">Sì, sono disponibili anche linee dedicate ai giovani sportivi con taglie junior/ragazzo.</div>
+        <button class="faq-btn"><span class="faq-num">07</span><span class="faq-q">Le vestibilita sono differenziate tra uomo e donna?</span><span class="faq-plus">+</span></button>
+        <div class="faq-ans">Si, il catalogo triathlon include modelli uomo e donna con taglie e costruzioni dedicate.</div>
       </div>
       <div class="faq-item">
         <button class="faq-btn"><span class="faq-num">08</span><span class="faq-q">Come posso selezionare correttamente la mia taglia?</span><span class="faq-plus">+</span></button>
@@ -1355,7 +1311,7 @@
             <img src="images/logo bianco.png" alt="Bicycle Line">
           </a>
         </div>
-        <p class="footer-tagline">Abbigliamento tecnico da ciclismo personalizzato.<br>Produzione italiana dal 1987.</p>
+        <p class="footer-tagline">Abbigliamento tecnico da triathlon personalizzato.<br>Produzione italiana dal 1987.</p>
       </div>
       <div class="footer-col">
         <h4>Bicycle Line</h4>
@@ -1368,7 +1324,6 @@
         <h4>Shop</h4>
         <a href="https://www.bicycle-line.com/it/947-uomo">Uomo</a>
         <a href="https://www.bicycle-line.com/it/948-donna">Donna</a>
-        <a href="https://www.bicycle-line.com/it/949-cat-bambino">Bambino</a>
         <a href="https://www.bicycle-line.com/it/1109-offerte">Offerte</a>
       </div>
       <div class="footer-col">
