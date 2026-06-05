@@ -470,6 +470,19 @@
 
     .cat-card:hover img { transform: scale(1.04); }
 
+    .cat-grid-skating {
+      grid-template-columns: repeat(2, minmax(0, 560px)) !important;
+      justify-content: center;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+      gap: 32px;
+    }
+
+    .cat-grid-skating .cat-card {
+      aspect-ratio: 4/5;
+    }
+
     .cat-overlay {
       position: absolute;
       inset: 0;
@@ -931,6 +944,7 @@
       .topbar-right { display: none; }
       .process-grid { grid-template-columns: 1fr; }
       .cat-grid { grid-template-columns: 1fr; }
+      .cat-grid-skating { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; max-width: 940px; gap: 24px; }
       .contact-grid { grid-template-columns: 1fr; gap: 48px; }
       .reviews-grid { grid-template-columns: 1fr; }
       .values-grid { grid-template-columns: 1fr 1fr; }
@@ -941,11 +955,13 @@
       .editorial-overlay { padding: 32px; }
       .value-card { padding: 28px; }
       .cat-card { aspect-ratio: 4/5; }
+      .cat-grid-skating .cat-card { aspect-ratio: 4/5; }
     }
 
     @media (max-width: 480px) {
       .values-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; }
+      .cat-grid-skating { grid-template-columns: 1fr !important; max-width: 400px; gap: 24px; }
       .wrap { padding: 0 20px; }
     }
   
@@ -1079,9 +1095,9 @@
 
 <!-- CATEGORY GRID: UOMO / DONNA -->
 <section class="section-sm" style="background: var(--white);">
-  <div class="cat-grid">
+  <div class="cat-grid cat-grid-skating" style="grid-template-columns: repeat(2, 1fr);">
     <a href="./uomo-en.html" class="cat-card fade-up">
-      <img src="../images/uomo.png" alt="Men">
+      <img src="../images/uomo.png" alt="Men" style="object-fit:contain; padding:32px; background:#f5f5f5;">
       <div class="cat-overlay"></div>
       <div class="cat-copy">
         <span class="cat-title">Men</span>
@@ -1089,7 +1105,7 @@
       </div>
     </a>
     <a href="./donna-en.html" class="cat-card fade-up">
-      <img src="../images/donna.png" alt="Women">
+      <img src="../images/donna.png" alt="Women" style="object-fit:contain; padding:32px; background:#f5f5f5;">
       <div class="cat-overlay"></div>
       <div class="cat-copy">
         <span class="cat-title">Women</span>
