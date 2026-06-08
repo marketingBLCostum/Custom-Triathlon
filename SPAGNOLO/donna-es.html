@@ -1413,6 +1413,39 @@
 </footer>
   </div>
 
+<script>
+// Catalog language and mobile navigation toggle
+const langToggle = document.getElementById('lang-toggle');
+const langDropdown = document.getElementById('lang-dropdown');
+const mobileNav = document.getElementById('mobile-nav');
+const hamburger = document.getElementById('hamburger');
+const mobileClose = document.getElementById('mobile-close');
+
+if (langToggle && langDropdown) {
+  langToggle.addEventListener('click', (event) => {
+    event.stopPropagation();
+    langDropdown.classList.toggle('open');
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!langToggle.contains(event.target) && !langDropdown.contains(event.target)) {
+      langDropdown.classList.remove('open');
+    }
+  });
+}
+
+if (hamburger && mobileNav) {
+  hamburger.addEventListener('click', () => {
+    mobileNav.classList.add('open');
+  });
+}
+
+if (mobileClose && mobileNav) {
+  mobileClose.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+  });
+}
+</script>
 </body>
 </html>
 
