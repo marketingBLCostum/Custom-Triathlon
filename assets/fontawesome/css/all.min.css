@@ -68,3 +68,4 @@
   :root .topbar-right { display: none; }
 }
 @media (max-width: 600px) { .sidebar .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; column-gap: 20px !important; } .sidebar .bars { gap: 6px; } .sidebar .bars span { width: 22px; } }
+@media (max-width: 768px) { .nav-logo img { height: 40px !important; } }
